@@ -14,4 +14,4 @@ This is highly dependent on configuration and needs, but here is a list of the i
 
 ## Misc Parts
 - 2 [AC Distribution Blocks](https://www.aliexpress.us/item/3256805026929255.html) - Used to distribute AC power to various components that require it.
-- 2 [RC Snubbers](RC Snubbers - https://www.amazon.com/JESSINIE-Absorption-Protection-Electromagnetic-Anti-Interference/dp/B0BG2BGJYZ) - Used to suppress voltage spikes and transients in electrical systems by absorbing energy discharged from inductive loads when a switch is turned off, preventing damage to sensitive components by limiting the rate of voltage change.
+- 2 [RC Snubbers](https://www.amazon.com/JESSINIE-Absorption-Protection-Electromagnetic-Anti-Interference/dp/B0BG2BGJYZ) - Used to suppress voltage spikes and transients in electrical systems by absorbing energy discharged from inductive loads when a switch is turned off, preventing damage to sensitive components by limiting the rate of voltage change.
