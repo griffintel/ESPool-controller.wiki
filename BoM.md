@@ -19,9 +19,10 @@ This is highly dependent on configuration and needs, but here is a list of the i
 - 1 [2NO Contactor](https://www.aliexpress.us/item/2251832485590219.html) - This controls the power to the pump.  When it is turned on, power flows out to the NO/NC contactor which then directs it to the appropriate input on the pump.
 
 ## Sensors
-- DS18B20
+- 2 DS18B20s - One is held by a cable gland to measure outside temperature, one is installed in a sensor bypass to measure the water temperature.
 
 ## Misc Parts
 - 3 [Capacitive Touch Buttons](https://www.aliexpress.us/item/3256803065567701.html) - These are hot-glued to the inside of enclosure's front door.  I felt that using these switches provided an additional level of safety because they can be "pressed" by simply touching the front of the enclosure.  This means less holes in the enclosure and one less reason to open the enclosure while energized.
 - 2 [AC Distribution Blocks](https://www.aliexpress.us/item/3256805026929255.html) - Used to distribute AC power to various components that require it.
 - 2 [RC Snubbers](https://www.amazon.com/JESSINIE-Absorption-Protection-Electromagnetic-Anti-Interference/dp/B0BG2BGJYZ) - Used to suppress voltage spikes and transients in electrical systems by absorbing energy discharged from inductive loads when a switch is turned off, preventing damage to sensitive components by limiting the rate of voltage change.
+- Misc resistors, capacitors, optocouplers, mounted on a perf board for things like pulling up GPIOs that are being used.
